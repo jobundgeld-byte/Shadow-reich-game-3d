@@ -26,3 +26,10 @@
 - Upgrade +1 bis +9 in 3D.
 - Mini-Shadow Pet (3D).
 - Multiplayer-Server (kostet Geld, nur mit Bennys Ja).
+
+## Realistischer Charakter (2026-12-12)
+- Benny: Upgrade auf realistisch/semi-realistisch wie Genshin/Fortnite Mobile, 60 FPS. ERST NUR Charakter, Screenshots vorne/hinten/Laufen, Welt erst nach seinem "Der sieht real aus".
+- scripts/character_model_3d.gd: Schatten-Krieger ~1,85 m, Gelenk-Hierarchie (Hüfte/Torso/Kopf/Schultern/Ellenbogen/Hüften/Knie), gemaltes Gesicht (assets/textures/face.png: Augen/Brauen/Nase/Mund/Stoppeln/Narbe) + 3D-Nase/Ohren, Haare (Kappe+Fransen+Seiten+Rücken), PBR-Rüstung (dunkler Stahl + Gold, Pauldrons 3-lagig, Brustpanzer, Faulds, Tabard mit Halbmond, Cape mit Halbmond+Goldsaum), Leder-Gürtel/Stiefel mit Stahlkappe, Schwert (Metallklinge, violette Schneide, Gold-Parierstange, Edelstein). Texturen selbst generiert (PIL, 512px): skin/face/hair/steel/dark_steel/gold/leather/cloth/tabard/cape/grass.
+- Animationen prozedural: Idle (Atmen), Lauf (Arme/Beine/Cape), Angriff (Ausholen+Schlag), Hit (Zucken).
+- Showcase: scripts/character_showcase.gd rendert echte Screenshots via Xvfb+Mesa (screenshots/krieger_vorne|hinten|laufen.png). Godot-BoxMesh-UVs sind ein Netz (keine volle Textur pro Face) -> Tabard als QuadMesh.
+- Commit 6b4b443, gepusht. Wartet auf Bennys Urteil, bevor Welt realistisch umgebaut wird.
