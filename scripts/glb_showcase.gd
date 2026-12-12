@@ -36,8 +36,8 @@ func _init() -> void:
 	sun.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
 	world.add_child(sun)
 	var fill := DirectionalLight3D.new()
-	fill.rotation_degrees = Vector3(-20, 140, 0)
-	fill.light_energy = 0.3
+	fill.rotation_degrees = Vector3(-25, 25, 0)
+	fill.light_energy = 0.55
 	fill.light_color = Color(0.75, 0.82, 1.0)
 	world.add_child(fill)
 	# Gras-Boden + Steinscheibe

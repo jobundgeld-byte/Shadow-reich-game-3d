@@ -102,5 +102,5 @@ col = np.clip(col * noise[:, None] * ao[:, None], 0, 1)
 
 rgba = np.hstack([col, np.ones((len(v), 1))])
 dec.visual = trimesh.visual.ColorVisuals(mesh=dec, vertex_colors=(rgba * 255).astype(np.uint8))
-dec.export("assets/models/krieger_painted.glb")
-print("exported krieger_painted.glb")
+dec.export("assets/models/krieger_painted_v2.glb")
+print("exported krieger_painted_v2.glb")
